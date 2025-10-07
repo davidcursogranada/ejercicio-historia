@@ -11,14 +11,15 @@ Ahora, es el momento de usar la concatenación. Construye una variable que una t
 
 let nombre; let clase;  let arma; let vicio; let historia; let lugar; let descripcion;
 lugar=prompt("donde estás?")
-nombre=prompt("escribe tu puto nombre");
-clase =prompt("escribe tu puto clase");
- const raza=prompt("elige tu puta raza QUE NO PODRÁS CAMBIAR");
+nombre=prompt("escribe tu  nombre");
+clase =prompt("escribe tu  clase");
+ const raza=prompt("elige tu  raza QUE NO PODRÁS CAMBIAR");
 arma=prompt("elige tu arma");
-vicio=prompt("que vicio tienes guarrillo?");
+vicio=prompt("que vicio prohibido tienes?");
 
 descripcion=` <h2>Eres un  ${raza} ${clase} llamado ${nombre}, tus padres murieron tragicamente en la guerra de los olores fuertes del 36, tienes un terrible secreto y es que te gusta demasiado ${vicio}</h2>`;
 historia=`<p style="background-image: url('fondo.png'); background-size: cover; padding: 20px; color: white; font-family: Arial, sans-serif; border-radius: 10px;"> Estabas tranquilamente en ${lugar} mientras te dabas una vuelta, cuando de repente te ataca  un yonki de maná, le atacas con tu ${arma} y consigues derrotarlo... lamentablemente no hay presupuesto para mas y mueres de forma ridicula  azotado con una toalla mojada hasta tu fallecimiento`;
 
 document.write(descripcion);
+
 document.write(historia);
